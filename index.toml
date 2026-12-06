@@ -46,6 +46,16 @@ hash = "892e6262419b53f51c1baf7b2c4b83840df8559c92ddddc8c6fa78859af898df"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "bff09426b22baae5b9aff4cbc028126731805cab1b5dbb7f0a7432ac64b9002c"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "ed40997521fc43250912c52dbcf791bd8c51c01285ec65de65a38423a75736b8"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
 metafile = true
