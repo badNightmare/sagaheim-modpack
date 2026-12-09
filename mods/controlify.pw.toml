@@ -1,0 +1,13 @@
+name = "Controlify (Controller support)"
+filename = "controlify-4.0.0+mc26.3-universal.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DOUdJVEm/versions/aldvcC5X/controlify-4.0.0%2Bmc26.3-universal.jar"
+hash-format = "sha512"
+hash = "826bf112d4d405ce8a33cba034f9abdcc6f90d82675cf4b3421aba0c9efc369442ce52ed0f722b58ff34776e553d066cee90814882c06404be05e3a27bcf76ab"
+
+[update]
+[update.modrinth]
+mod-id = "DOUdJVEm"
+version = "aldvcC5X"

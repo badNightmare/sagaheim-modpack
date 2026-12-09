@@ -41,6 +41,11 @@ hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
 metafile = true
 
 [[files]]
+file = "mods/controlify.pw.toml"
+hash = "1287b5de9a01c901a5078f378e1a91d150f0a53689aa66dc8d14a70d79071194"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "892e6262419b53f51c1baf7b2c4b83840df8559c92ddddc8c6fa78859af898df"
 metafile = true
