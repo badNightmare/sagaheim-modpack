@@ -17,7 +17,7 @@ preserve = true
 
 [[files]]
 file = "config/litematica.json"
-hash = "12a1e891acb75224f12cafdb2239473fbf28bf27b152ba06521bdf498e10fd7f"
+hash = "401a06e62edbeb63215a819aaf55bab72676bff94692e19539bd25b5745ebea1"
 preserve = true
 
 [[files]]
