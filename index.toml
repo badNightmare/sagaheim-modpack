@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryhud.json"
-hash = "1369e2df1d8d9ea7c7b9d29f4b0b53eee7461e0b0c161e75bb8801b5f722b758"
+hash = "eaab6ed6ab27de0d91f594f233defdc9666ce8093837395a553e037b3e7632b7"
 preserve = true
 
 [[files]]
