@@ -16,6 +16,11 @@ hash = "a663f32273554bb15ba47f857c73bd70ea54a963df6684c29b56824d4b6f630a"
 preserve = true
 
 [[files]]
+file = "config/litematica.json"
+hash = "12a1e891acb75224f12cafdb2239473fbf28bf27b152ba06521bdf498e10fd7f"
+preserve = true
+
+[[files]]
 file = "config/tweakeroo.json"
 hash = "ab79ea02c95890f6183881105b37f95d479214837f763008bd77f313a11184aa"
 preserve = true
