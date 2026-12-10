@@ -6,8 +6,18 @@ hash = "cdc0f14abed698608f0156342fcdc26d96e47aa00452f41e4f5739740fe67aea"
 preserve = true
 
 [[files]]
+file = "config/inventoryhud.json"
+hash = "eaab6ed6ab27de0d91f594f233defdc9666ce8093837395a553e037b3e7632b7"
+preserve = true
+
+[[files]]
 file = "config/iris.properties"
 hash = "a663f32273554bb15ba47f857c73bd70ea54a963df6684c29b56824d4b6f630a"
+preserve = true
+
+[[files]]
+file = "config/litematica.json"
+hash = "401a06e62edbeb63215a819aaf55bab72676bff94692e19539bd25b5745ebea1"
 preserve = true
 
 [[files]]
@@ -182,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "29d3d9621f4f86d155ae9244021301dadf42f1523feb2bb7705c17695bd313eb"
+hash = "cddb1ba425d7feee8ffb5ad17baf09d437ab458a241b5af809b3b0bb0786972e"
 preserve = true
 
 [[files]]
