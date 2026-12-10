@@ -139,7 +139,7 @@ key_key.spectatorHotbar:key.mouse.middle
 key_key.swapOffhand:key.keyboard.f
 key_key.saveToolbarActivator:key.keyboard.c
 key_key.loadToolbarActivator:key.keyboard.x
-key_key.advancements:key.keyboard.l
+key_key.advancements:key.keyboard.unknown
 key_key.quickActions:key.keyboard.g
 key_key.debug.overlay:key.keyboard.f3
 key_key.debug.modifier:key.keyboard.f3
@@ -176,7 +176,7 @@ key_key.debug.improvedTransparency:key.keyboard.x
 key_key.light-overlay.toggle:key.keyboard.f9
 key_key.light-overlay.openConfig:key.keyboard.unknown
 key_key.light-overlay.cycleMode:key.keyboard.unknown
-key_key.firstperson.toggle:key.keyboard.295
+key_key.firstperson.toggle:key.keyboard.f6
 key_key.inventoryhud.toggle:key.keyboard.i
 key_key.inventoryhud.openconfig:key.keyboard.o
 key_key.inventoryhud.togglepot:key.keyboard.unknown
@@ -189,8 +189,8 @@ key_key.presencefootsteps.debug_toggle:key.keyboard.unknown
 key_key.status_gui:key.keyboard.u
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.m
-key_key.disable_voice_chat:key.keyboard.n
+key_key.mute_microphone:key.keyboard.unknown
+key_key.disable_voice_chat:key.keyboard.unknown
 key_key.hide_icons:key.keyboard.unknown
 key_key.voice_chat:key.keyboard.v
 key_key.voice_chat_settings:key.keyboard.unknown
@@ -200,7 +200,7 @@ key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_gui.xaero_zoom_in:key.keyboard.unknown
 key_gui.xaero_zoom_out:key.keyboard.unknown
 key_gui.xaero_new_waypoint:key.keyboard.b
-key_gui.xaero_waypoints_key:key.keyboard.u
+key_gui.xaero_waypoints_key:key.keyboard.unknown
 key_gui.xaero_enlarge_map:key.keyboard.z
 key_gui.xaero_toggle_map:key.keyboard.unknown
 key_gui.xaero_toggle_waypoints:key.keyboard.unknown
@@ -229,7 +229,7 @@ key_gui.xaero_quick_confirm:key.keyboard.right.shift
 key_gui.xaero_toggle_dimension:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.r
 key_iris.keybind.toggleShaders:key.keyboard.k
-key_iris.keybind.shaderPackSelection:key.keyboard.i
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
 soundCategory_master:0.34602649006622516
 soundCategory_music:0.0
