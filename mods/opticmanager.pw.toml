@@ -1,0 +1,13 @@
+name = "OpticManager"
+filename = "OpticManager_FABRIC_v1.3.6_mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JA3QLYOA/versions/oHa9dXqZ/OpticManager_FABRIC_v1.3.6_mc26.3.jar"
+hash-format = "sha512"
+hash = "f32314b8d1b413b8695c29ce79e22b91562d898f7a71fe6e7b48c64481739e88cede4a5183a633ab4121cd897d035aaa9ea1932adbd49d1ec05e98e47a20135d"
+
+[update]
+[update.modrinth]
+mod-id = "JA3QLYOA"
+version = "oHa9dXqZ"

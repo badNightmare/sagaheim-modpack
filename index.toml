@@ -56,6 +56,11 @@ hash = "1287b5de9a01c901a5078f378e1a91d150f0a53689aa66dc8d14a70d79071194"
 metafile = true
 
 [[files]]
+file = "mods/creativecore.pw.toml"
+hash = "e1d2c5cd8021b81b16ec7d09302ad6ee7420bfecae68d39bc1ba035aebb3ed35"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "892e6262419b53f51c1baf7b2c4b83840df8559c92ddddc8c6fa78859af898df"
 metafile = true
@@ -128,6 +133,11 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
+metafile = true
+
+[[files]]
+file = "mods/opticmanager.pw.toml"
+hash = "bb128223e5cb0ae43dfd3601fc491313db7fe19557489f7638f8d57dba82869e"
 metafile = true
 
 [[files]]
